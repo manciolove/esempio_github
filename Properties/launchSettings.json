@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "esempio_github": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
